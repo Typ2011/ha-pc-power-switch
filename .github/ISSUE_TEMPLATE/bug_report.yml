@@ -1,0 +1,54 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does the problem occur?
+      options:
+        - Windows setup
+        - Pairing
+        - Turning the PC on (Wake-on-LAN)
+        - Turning the PC off
+        - State of the switch
+        - Antivirus or SmartScreen warning
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PC Power Switch version
+      description: Shown in HACS, and on the PC under Settings > Apps.
+    validations:
+      required: true
+  - type: input
+    id: home_assistant
+    attributes:
+      label: Home Assistant version and installation type
+      placeholder: 2026.12.3, Home Assistant OS
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: >-
+        Messages about windows_pc_power_switch from the Home Assistant log, and
+        C:\Program Files\PC Power Switch\agent.log from the PC. Never post the content of key.txt.
+      render: text
