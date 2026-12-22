@@ -1,0 +1,3 @@
+pytest-homeassistant-custom-component==0.13.375
+# Newer versions do not match this Home Assistant version.
+habluetooth==7.1.2

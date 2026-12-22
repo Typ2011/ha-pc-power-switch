@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>PC Power Switch app icon</title>
+  <defs>
+    <linearGradient id="monitorBlue" gradientUnits="userSpaceOnUse" x1="52" y1="126" x2="972" y2="898">
+      <stop offset="0" stop-color="#18BCF2"/>
+      <stop offset="1" stop-color="#0A84D6"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#monitorBlue)" d="M432 714H592V806Q592 824 610 824H677Q714 824 714 861Q714 898 677 898H347Q310 898 310 861Q310 824 347 824H414Q432 824 432 806Z"/>
+  <rect x="52" y="126" width="920" height="610" rx="82" fill="url(#monitorBlue)"/>
+  <path d="M633.62 318.38 A172 172 0 1 1 390.38 318.38 M512 247V408" fill="none" stroke="#FFFFFF" stroke-width="70" stroke-linecap="round"/>
+</svg>

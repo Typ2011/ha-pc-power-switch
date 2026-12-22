@@ -1,0 +1,7 @@
+*.exe
+dist/
+__pycache__/
+.pytest_cache/
+.env
+.mcp.json
+.claude/

@@ -1,0 +1,31 @@
+# Pushing a tag such as v1.0.0 builds the Windows setup and publishes the release.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - name: Check that both versions match the tag
+        shell: bash
+        run: |
+          grep -qE "version += \"${GITHUB_REF_NAME#v}\"" agent/main.go
+          grep -qF "\"version\": \"${GITHUB_REF_NAME#v}\"" custom_components/windows_pc_power_switch/manifest.json
+      - run: go test ./...
+        working-directory: agent
+      - run: ./build.ps1
+      - run: gh release create "$GITHUB_REF_NAME" dist/PC-Power-Switch-Setup.exe --verify-tag --generate-notes
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select your PC",
+        "description": "These PCs are waiting to be paired.",
+        "data": {
+          "pc": "PC"
+        }
+      },
+      "not_found": {
+        "title": "No PC found",
+        "description": "Make sure the PC is on, the PC Power Switch program is running, and the PC is not paired yet.",
+        "menu_options": {
+          "user": "Search again",
+          "manual": "Enter IP address manually"
+        }
+      },
+      "manual": {
+        "title": "Enter IP address",
+        "data": {
+          "host": "Host",
+          "port": "Port"
+        },
+        "data_description": {
+          "host": "Hostname or IP address of the PC.",
+          "port": "Port of the PC Power Switch program."
+        }
+      },
+      "pair": {
+        "title": "Confirm on the PC"
+      },
+      "failed": {
+        "title": "Pairing failed",
+        "description": "Submit to try again with a new code."
+      }
+    },
+    "progress": {
+      "pair": "A window is open on the PC. Approve it only if it shows the code **{code}**."
+    },
+    "error": {
+      "denied": "The request was declined or not answered on the PC.",
+      "already_paired": "This PC is already paired with a Home Assistant. To reset it, search for PC Power Switch in the Start menu of the PC and choose to pair again.",
+      "busy": "The PC is busy with another pairing request, or one was just declined. Wait 30 seconds.",
+      "nobody_signed_in": "Nobody is signed in to Windows on the PC. Sign in first.",
+      "cannot_connect": "Could not connect to the PC Power Switch program. Check that the PC is on and the address is correct.",
+      "no_mac": "The PC did not report a valid MAC address, which is needed to turn it on.",
+      "unexpected": "The PC gave an unexpected answer. Check that the PC Power Switch program is up to date."
+    },
+    "abort": {
+      "connection_updated": "This PC was already set up. Its connection was updated."
+    }
+  },
+  "selector": {
+    "pc": {
+      "options": {
+        "manual": "Enter IP address manually"
+      }
+    }
+  }
+}
